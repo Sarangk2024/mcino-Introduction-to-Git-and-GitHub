@@ -1,0 +1,7 @@
+$ git branch -avv
+  bug-fix-revert              b21f6e5 Update README with simple interest calculator details
+  bug-fix-typo                0d79062 [origin/bug-fix-typo] Fixed typo
+* main                        b21f6e5 [origin/main: ahead 1] Update README with simple interest calculator details
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 0d79062 Fixed typo
+  remotes/origin/main         0d79062 Fixed typo

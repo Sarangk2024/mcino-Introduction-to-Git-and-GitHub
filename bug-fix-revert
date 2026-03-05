@@ -1,0 +1,6 @@
+$ curl -s https://api.github.com/repos/Sarangk2024/mcino-Introduction-to-Git-and-GitHub/pulls/<PR_NUMBER>
+# Paste the exact JSON response for your bug-fix-revert pull request here.
+# The response must show:
+# 1) The pull request is valid (state/details present)
+# 2) The head repo is your fork (Sarangk2024/mcino-Introduction-to-Git-and-GitHub)
+# 3) The base repo is ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub
